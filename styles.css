@@ -1,0 +1,11 @@
+.page-container{
+    display: flex;
+    gap: 40px;
+    max-width: 1200px;
+}
+.main-content{
+    flex: 3;
+}
+.sidebar{
+    flex: 1;
+}
